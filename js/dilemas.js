@@ -208,12 +208,12 @@ const DILEMAS = [
   "a": "Keep the promise and say nothing.",
   "b": "Tell an adult (her family, her tutor) even if her friend gets angry.",
   "otra": "Talk to her friend first, tell her she is scared and give her a deadline to stop or tell someone herself.",
-  "enjuego": "Loyalty and promises versus responsibility and care for the other person. What does being a good friend mean?",
+  "enjuego": "Loyalty and promises versus caring for the other person. What does being a good friend mean? When someone is in danger, telling a trusted adult is not betrayal: it is caring.",
   "preguntas": [
    "Do all promises have to be kept? Are there promises we should never make?",
    "If the girl tells and her friend stops talking to her, has she done something wrong?"
   ],
-  "ysi": "What if the secret were not the rooftop, but that a stranger from the internet, an adult, is asking her friend for photos and tells her not to tell anyone? Does the urgency change? Does the answer change?"
+  "ysi": "What if the girl doesn't dare to tell on her own? Who could she go with, and how could she say it so that her friend doesn't feel betrayed?"
  },
  {
   "grupo": "dia",

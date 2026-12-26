@@ -106,7 +106,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-publicidad": {
   "subject": "ipc",
@@ -204,7 +204,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-argumentar": {
   "subject": "ipc",
@@ -289,7 +289,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-consumo": {
   "subject": "ipc",
@@ -381,7 +381,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-pensar": {
   "subject": "ipc",
@@ -469,7 +469,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-tecnologia": {
   "subject": "ipc",
@@ -567,7 +567,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-medios": {
   "subject": "ipc",
@@ -652,7 +652,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-sesgos": {
   "subject": "ipc",
@@ -740,7 +740,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-dialogo": {
   "subject": "ipc",
@@ -830,7 +830,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-genero": {
   "subject": "ipc",
@@ -931,7 +931,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO · Based on S. Federici, ‘Caliban and the Witch’"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO · Based on S. Federici, ‘Caliban and the Witch’"
  },
  "ipc-fastfashion": {
   "subject": "ipc",
@@ -1037,7 +1037,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  },
  "ipc-emociones": {
   "subject": "ipc",
@@ -1126,6 +1126,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Critical Thinking 2nd ESO"
+  "foot": "PHILOSOPHY CLASSROOM · Critical Thinking 2nd ESO"
  }
 };
