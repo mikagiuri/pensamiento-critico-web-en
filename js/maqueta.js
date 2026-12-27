@@ -1005,6 +1005,16 @@ const MAQUETA = {
   "id": "B-MED-VIAS-01",
   "pie": "The timeline presents the five ways and their background, clarifying the a posteriori nature of the Thomistic arguments."
  },
+ "hf-fe-razon-256": {
+  "tipo": "esquema",
+  "id": "B2-REL-02",
+  "pie": "The four steps of knowledge, from the particular thing to the concept and back."
+ },
+ "hf-fe-razon-57": {
+  "tipo": "esquema",
+  "id": "B2-REL-01",
+  "pie": "Faith and reason, God, the human being, knowledge and law: Aquinas’s thought in a single diagram."
+ },
  "hf-fe-razon-62": {
   "tipo": "img",
   "src": "media/galeria/avicena_medikuenprintzea.jpg",
