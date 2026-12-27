@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "Emotions: the body that evaluates"], ["#teoria/fil-t2/3", "From attitudes to policies: five models of living together"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Emotions: the body that evaluates"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "From attitudes to policies: five models of living together"]],
     "fil-t3": [["#teoria/fil-t3/1", "Can we trust what we perceive and remember?"], ["#teoria/fil-t3/5", "Post-truth in more depth"], ["#teoria/fil-t3/7", "Who has been able to do science: barriers with a date"], ["#teoria/fil-t3/7", "The Matilda effect"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "Artificial intelligence as an object of philosophical study"]],
     "fil-t4": [["#teoria/fil-t4/12", "Why we reason badly: cognitive biases"]],
