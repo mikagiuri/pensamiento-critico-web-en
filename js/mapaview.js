@@ -12,15 +12,11 @@ const MAPA_TXT = {
 };
 const MAPA_SUBJ = { fil: "Philosophy, Year 1 of Bachillerato", hf: "History of Philosophy, Year 2 of Bachillerato", ipc: "Critical Thinking, 2nd ESO" };
 const MAPA_DESC = {
-  inicio: "The workshop’s home page, with the three subjects and the timetable.",
   fil: "The subject sheet: topics, resources and how to study.",
   hf: "The subject sheet: topics, resources and how to study.",
   ipc: "The subject sheet: units, resources and how to study.",
-  sesiones: "What is done in each class session.",
-  calendario: "Course dates, assessment periods and exams.",
-  tiempo: "How the time for each topic is divided up.",
   teoria: "The notes for each topic, with explorations to go further.",
-  clases: "The Critical Thinking course, session by session.",
+  clases: "Critical Thinking sessions, grouped by topic.",
   materiales: "Worksheets, activities and documents to download.",
   cuentos: "Stories to think with, with their questions.",
   tarjetas: "Revision cards: question on the front, answer on the back.",
@@ -61,7 +57,6 @@ const MAPA_DESC = {
   logica_pca: "The dirty tricks of arguing, so you can spot them.",
   unidad: "All the questions from a unit, together.",
   rubricas: "How assignments and exams are marked.",
-  evidencias: "Evidence of learning from last year.",
   recursos: "External links and tools.",
   prepara_PAU: "What the university entrance exam is like.",
   comentario: "How to write a text commentary, with worked examples.",

@@ -1,66 +1,11 @@
 // Generado por web_i18n/i18n_rebuild.js (en) a partir de web/js/data.js. No editar a mano: editar la memoria tm/en.json y regenerar.
-const WEEK = [
- [
-  "8:00",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "8:55",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "9:50",
-  "",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "Crit. thinking · S2"
-  ]
- ],
- [
-  "11:15",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "Crit. thinking · S1"
-  ],
-  ""
- ],
- [
-  "12:10",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "13:05",
-  "",
-  "",
-  "",
-  "",
-  ""
- ]
-];
+const WEEK = [];
 const SUBJECTS = {
  "ipc": {
   "name": "Critical thinking",
-  "kick": "2nd ESO · Start of the school year",
+  "kick": "2nd ESO",
   "color": "var(--ipc)",
-  "intro": "Lay the foundations of the course concepts (opinion, question and types of question, argumentation, debate, dialogue, critique, criterion, autonomy, conflict, negotiation) and carry out the initial pre-assessment.",
+  "intro": "Learn to give reasons, to spot traps and to think for yourself: questions, opinions, arguments, debate, dialogue, criterion, autonomy, conflict and negotiation.",
   "mats": [],
   "tools": [
    [

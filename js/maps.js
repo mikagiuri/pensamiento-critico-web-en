@@ -3,7 +3,7 @@ const MAPS = {
  "map-ipc-critico": {
   "subject": "ipc",
   "tema": "Critical Thinking · 2nd ESO",
-  "title": "Critical thinking: the course map",
+  "title": "Critical thinking: the map",
   "md": "# Critical thinking\n## Thinking for yourself\n- **Philosophy**: asking **questions** and seeking the foundation\n- **Reflection**: taking nothing for granted\n- **Philosophical dialogue**: thinking **with** others, not against them\n## Arguing\n- **Premises** → **conclusion**, linked by a good **inference**\n- Good argument: **true** premises + a conclusion that **follows**\n- Opinion ≠ argument: you have to give **reasons**\n### Fallacies (traps of reasoning)\n- **Ad hominem** — attacking the person, not the idea\n- **Straw man** — distorting what the other person says\n- **Ad populum** — ‘everybody says it, so it's true’\n- **Authority** — ‘a celebrity / influencer said it’\n- **False cause** — ‘it happened afterwards, so it caused it’\n- **False dilemma** — presenting only two options\n- **Fear and pity** — emotions instead of reasons\n## Media and manipulation\n- **Hoaxes and fake news**: lies that look like news\n- **Verifying**: source, evidence, cross-checking\n### Advertising\n- Sells **emotions** and **identity**, not products\n- **FOMO**, idealisation, influencers, repetition\n- **Pseudoscientific** language, hyperbole, false comparison\n## Consumption and happiness\n- **Consumer society**: endless buying, obsolescence\n- **Need vs want** · **Having vs being**\n- Does buying **make us happy**?\n## Projects\n- Write a **fake news story** with fallacies (and catch them)\n- **Comic** and **short film**"
  },
  "map-ipc-falacias": {

@@ -27,7 +27,7 @@
     nTarjetas: "{n} cards", nPreguntas: "{n} questions", anterior: "Previous topic", siguienteTema: "Next topic", anexos: "Explorations", epoca: "The period", epocaDe: "Period: {e}", volverTema: "Back to the topic",
     blEstudiar: "Study", blPau: "Prepare for the PAU", blPensar: "Think and write", blAmpliar: "Go deeper", pauBadge: "PAU reading",
     cronogramas: "Chronograms", disertaciones: "Essays", comparativas: "Comparisons", polemicas: "Controversies", comunidades: "Communities",
-    puenteFil: "You will see this again in Year 2 of Bachillerato", puenteHf: "You already saw this in Year 1 of Bachillerato", hfSig: "HP",
+    puenteFil: "In History of Philosophy (Year 2 of Bachillerato)", puenteHf: "In Philosophy (Year 1 of Bachillerato)", hfSig: "HP",
     otraWebHf: "(on the Year 2 website)", otraWebFil: "(on the Year 1 website)",   // (02-11, P-118) enlaces que salen a la otra web
     antes: "Before you start: {n} terms",   // (02-11, P-107)
     perseguidos: "Persecuted", duelo: "Duel of Reasons", juegos: "Games", logica: "Logic Corner", masFondo: "More on this topic",
@@ -160,7 +160,7 @@
   function unidadesDe(tema){
     var C = G("CURSO"); if (!coll("CLASES_IDX") || !Array.isArray(C) || !view("clases")) return [];
     return C.filter(function(u){ return CLASES_TEMA[u.unidad] === tema && u.sesiones && u.sesiones.length; })
-      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: t("unidad", { n: u.unidad }) + " · " + strip(String(u.titulo).replace(/\*\*/g, "")) }; });
+      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: strip(String(u.titulo).replace(/\*\*/g, "")) }; });   /* sin número de unidad: el alumnado no los ve (orden del 05-12) y «Clases» va por temas */
   }
   function items(go_, subject, tema){ return keysOf(go_, subject, tema).map(function(k){ return { go: go_, arg: k, label: labelOf(go_, k), size: sizeOf(go_, k) }; }); }
   function dilemasDe(teoriaKeys){
@@ -371,262 +371,262 @@
   /* (25-10) remapeo de los puentes sobre la teoría nueva de 1.º (los 94 de la opción A, aprobada por el profesor): borrador de Ollama revisable; textos en ui/<lang>.json. Ver 1_vivo/encargos/puentes_remapeo_2026-10-25 */
   var PUENTES = {
     "fil-t1": [
-      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"In Year 1 you saw that philosophy is a form of knowledge that asks about general questions."},
-      {"k":"hf-mito","n":3,"tit":"The emergence of philosophy: from myth to logos","txt":"In Year 1 you saw that philosophy is born as the passage from myth to logos."},
-      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"In Year 1 you saw that the first philosophers sought rational explanations of nature."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you saw that there are different types of knowledge and that not all of them have the same value."},
-      {"k":"hf-metodos","n":2,"tit":"The methods of philosophy","txt":"In Year 1 you saw that philosophical knowledge is rational, critical and argued."},
-      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"In Year 1 you saw that philosophy rejects dogmatism and examines beliefs."},
-      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"In Year 1 you saw that philosophy is divided into branches according to its questions."},
-      {"k":"hf-metafisica","n":15,"tit":"The modern metaphysical debate: dualism and materialism","txt":"In Year 1 you saw that metaphysics studies reality and being."},
-      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"In Year 1 you saw that ethics is a practical branch of philosophy."},
-      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"In Year 1 you saw that philosophy dialogues with science and deals with its foundations."},
-      {"k":"hf-modernidad","n":13,"tit":"The birth of modernity: the Renaissance, Protestantism and the Scientific Revolution","txt":"In Year 1 you saw that science studies verifiable fields and philosophy asks about foundations."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you saw that philosophy fulfils critical, orientating and analytical functions."}
+      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"Philosophy is a form of knowledge that asks about general questions."},
+      {"k":"hf-mito","n":3,"tit":"The emergence of philosophy: from myth to logos","txt":"Philosophy is born as the passage from myth to logos."},
+      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"The first philosophers sought rational explanations of nature."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"There are different types of knowledge and not all of them have the same value."},
+      {"k":"hf-metodos","n":2,"tit":"The methods of philosophy","txt":"Philosophical knowledge is rational, critical and argued."},
+      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"Philosophy rejects dogmatism and examines beliefs."},
+      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"Philosophy is divided into branches according to its questions."},
+      {"k":"hf-metafisica","n":15,"tit":"The modern metaphysical debate: dualism and materialism","txt":"Metaphysics studies reality and being."},
+      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"Ethics is a practical branch of philosophy."},
+      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"Philosophy dialogues with science and deals with its foundations."},
+      {"k":"hf-modernidad","n":13,"tit":"The birth of modernity: the Renaissance, Protestantism and the Scientific Revolution","txt":"Science studies verifiable fields and philosophy asks about foundations."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"Philosophy fulfils critical, orientating and analytical functions."}
     ],
     "hf-historicidad": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw what philosophy is; here you distinguish its historicity and its universality."},
-      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the question about the human being; here you treat it as a universal question that reappears in each context."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw that asking what exists is inevitable; here you see how that question reappears historically."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw the question of the good life; here you see why it reappears in different contexts."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"What philosophy is; here you distinguish its historicity and its universality."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"The question about the human being; here you treat it as a universal question that reappears in each context."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"Asking what exists is inevitable; here you see how that question reappears historically."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"The question of the good life; here you see why it reappears in different contexts."}
     ],
     "hf-mito": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the passage from myth to logos; here you study its historical conditions and its tensions."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the affinity between science and philosophy; here you trace it in the passage from myth to logos."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The passage from myth to logos; here you study its historical conditions and its tensions."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The affinity between science and philosophy; here you trace it in the passage from myth to logos."}
     ],
     "hf-preso": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the rational origin of philosophy; here you make concrete that search in the problem of physis and arché."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the enigma of identity; here you connect it with the Presocratic problem of change."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the appearance/reality opposition; here you place it in the Presocratic problem of being."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw beauty as number; here you return to the Pythagoreans as philosophers of physis."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The rational origin of philosophy; here you make concrete that search in the problem of physis and arché."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"The enigma of identity; here you connect it with the Presocratic problem of change."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The appearance/reality opposition; here you place it in the Presocratic problem of being."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"Beauty as number; here you return to the Pythagoreans as philosophers of physis."}
     ],
     "hf-platon": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the types of knowledge; here you distinguish opinion and science in Plato."},
-      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the body-soul separation; here Plato grounds it in his theory of Ideas."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the tension between senses and reason; here you explain it from the Platonic theory of Ideas."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the suspicion about the senses; here Plato transforms it into the theory of Ideas."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw moral objectivism; here Plato gives it its metaphysical foundation."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"In Year 1 you already saw the Republic as a just city; here you will learn its foundation: the world of Ideas."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw that beauty could be understood as something objective; here Plato elevates it to an Idea."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The types of knowledge; here you distinguish opinion and science in Plato."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"The body-soul separation; here Plato grounds it in his theory of Ideas."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The tension between senses and reason; here you explain it from the Platonic theory of Ideas."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The suspicion about the senses; here Plato transforms it into the theory of Ideas."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Moral objectivism; here Plato gives it its metaphysical foundation."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The Republic as a just city; here you learn its foundation: the world of Ideas."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"Beauty can be understood as something objective; here Plato elevates it to an Idea."}
     ],
     "hf-metodos": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the features of philosophical knowledge; here you turn them into methods: argument, interpretation and research."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw that Aristotle founded logic; here you place that method within the whole of philosophy."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The features of philosophical knowledge; here you turn them into methods: argument, interpretation and research."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"Aristotle founded logic; here you place that method within the whole of philosophy."}
     ],
     "hf-ilustracion": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the critical attitude; here the Enlightenment turns it into a public project of reason."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the idea of not letting oneself be deceived; here you develop it as the Enlightenment motto of sapere aude."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw moral autonomy; here you frame it within the Enlightenment project."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"In Year 1 you already saw the feminist waves; here the first one demands its share of Enlightenment reason."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The critical attitude; here the Enlightenment turns it into a public project of reason."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The idea of not letting oneself be deceived; here you develop it as the Enlightenment motto of sapere aude."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Moral autonomy; here you frame it within the Enlightenment project."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The feminist waves; here the first one demands its share of Enlightenment reason."}
     ],
     "hf-kant": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the branches of philosophy; here Kant organises them in his four questions and examines metaphysics."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the question ‘what can we know?’; here you study it as Kant's critical project."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw what metaphysics is; here Kant examines why it cannot be a scientific knowledge."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw the aesthetic Kant; here you place him within his critique of reason."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The branches of philosophy; here Kant organises them in his four questions and examines metaphysics."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The question ‘what can we know?’; here you study it as Kant's critical project."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"What metaphysics is; here Kant examines why it cannot be a scientific knowledge."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"The aesthetic Kant; here you place him within his critique of reason."}
     ],
     "hf-metafisica": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw what metaphysics is; here you enter the modern debate between dualism and materialism."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the dualism/monism opposition; here you place it in modern metaphysics."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the types of reality; here you see the modern debate between dualism and materialism."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"What metaphysics is; here you enter the modern debate between dualism and materialism."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"The dualism/monism opposition; here you place it in modern metaphysics."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The types of reality; here you see the modern debate between dualism and materialism."}
     ],
     "hf-etica-deber": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw that ethics is a branch; here you distinguish ethics of happiness and ethics of duty."},
-      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the idea of person; here Kant grounds it as an end in itself and dignity."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the problem of freedom; here Kant requires it for the ethics of duty."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw Kantian autonomy; here you integrate it into the ethics of duty."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"Ethics is a branch of philosophy; here you distinguish ethics of happiness and ethics of duty."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"The idea of person; here Kant grounds it as an end in itself and dignity."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The problem of freedom; here Kant requires it for the ethics of duty."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Kantian autonomy; here you integrate it into the ethics of duty."}
     ],
     "hf-analitica": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the relationship between philosophy and science; here you study the philosophy of science and the linguistic turn."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw that language defines the person; here you study how language orders the world."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the truth of judgements; here you analyse it from language and logic."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw the logic of Frege and Russell; here you understand why Russell wanted to order the world in words."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw Ayer's emotivism; here you place it within analytic philosophy."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw the problem of defining art; here you rethink it with Wittgenstein and family resemblances."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The relationship between philosophy and science; here you study the philosophy of science and the linguistic turn."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"Language defines the person; here you study how language orders the world."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The truth of judgements; here you analyse it from language and logic."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"The logic of Frege and Russell; here you understand why Russell wanted to order the world in words."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Ayer's emotivism; here you place it within analytic philosophy."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"The problem of defining art; here you rethink it with Wittgenstein and family resemblances."}
     ],
     "hf-modernidad": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the philosophy-science dialogue; here the scientific revolution forces a refounding of modern knowledge."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw scientific knowledge; here you place it in the modern scientific revolution."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"The philosophy-science dialogue; here the scientific revolution forces a refounding of modern knowledge."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"Scientific knowledge; here you place it in the modern scientific revolution."}
     ],
     "hf-siglo21": [
-      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw what philosophy is for; here you apply those functions to the challenges of the 21st century."},
-      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"The human being according to the sciences: hominisation and humanisation","txt":"In Year 1 you already saw that culture constructs identity and norms; here you analyse gender and body norms as social constructions."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the problem of post-truth; here you insert it into the challenges of the 21st century."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the problem of artificial mind; here you connect it with the challenges of the virtual world and care."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw the ethics of care; here you apply it to the challenges of the 21st century."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"In Year 1 you already saw global challenges; here they become the map of problems of the 21st century."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw the centrality of the image; here you analyse it as a challenge of the 21st century."}
+      {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"What philosophy is for; here you apply those functions to the challenges of the 21st century."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"The human being according to the sciences: hominisation and humanisation","txt":"Culture constructs identity and norms; here you analyse gender and body norms as social constructions."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The problem of post-truth; here you insert it into the challenges of the 21st century."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The problem of artificial mind; here you connect it with the challenges of the virtual world and care."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"The ethics of care; here you apply it to the challenges of the 21st century."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"Global challenges; here they become the map of problems of the 21st century."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"The centrality of the image; here you analyse it as a challenge of the 21st century."}
     ],
     "fil-t2": [
-      {"k":"hf-antropologia","n":7,"tit":"Classical anthropology: Socrates, Plato and Aristotle","txt":"In Year 1 you saw that the human being is an enigma to itself."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"In Year 1 you saw that only the human being asks itself what it is."},
-      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"In Year 1 you opened a question that is not only scientific."},
-      {"k":"hf-sofistas","n":5,"tit":"The Greek Enlightenment: the Sophists, Socrates and Aspasia","txt":"In Year 1 you distinguished between natural traits and cultural traits."},
-      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"In Year 1 you saw that Aristotle defines the human being as zôon politikón."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you saw that identity is formed within a culture."},
-      {"k":"hf-metafisica","n":15,"tit":"The modern metaphysical debate: dualism and materialism","txt":"In Year 1 you saw the mind-body problem and the dualist and monist positions."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you saw that dualism separates body and soul."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"In Year 1 you saw self-consciousness and introspection."},
-      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"In Year 1 you saw that language is a deeply human trait."},
-      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"In Year 1 you saw the notion of person as a conscious being with language."},
-      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"In Year 1 you saw the problem of personal identity with the ship of Theseus."},
-      {"k":"hf-etica","n":8,"tit":"Classical ethics: intellectualism, virtues and eudaimonia","txt":"In Year 1 you distinguished meaning as the purpose of life."},
-      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"In Year 1 you saw that there are several answers to the meaning of life."}
+      {"k":"hf-antropologia","n":7,"tit":"Classical anthropology: Socrates, Plato and Aristotle","txt":"The human being is an enigma to itself."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"Only the human being asks itself what it is."},
+      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"The question of the human being, which is not only scientific."},
+      {"k":"hf-sofistas","n":5,"tit":"The Greek Enlightenment: the Sophists, Socrates and Aspasia","txt":"The distinction between natural traits and cultural traits."},
+      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"Aristotle defines the human being as zôon politikón."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"Identity is formed within a culture."},
+      {"k":"hf-metafisica","n":15,"tit":"The modern metaphysical debate: dualism and materialism","txt":"The mind-body problem and the dualist and monist positions."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"Dualism separates body and soul."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"Self-consciousness and introspection."},
+      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"Language is a deeply human trait."},
+      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"The notion of person as a conscious being with language."},
+      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"The problem of personal identity with the ship of Theseus."},
+      {"k":"hf-etica","n":8,"tit":"Classical ethics: intellectualism, virtues and eudaimonia","txt":"Meaning as the purpose of life."},
+      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"There are several answers to the meaning of life."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw that the human being asks about its own being; here Socrates turns that self-questioning into a philosophical method."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the Aristotelian substance; here you use it to understand the soul as the form of the body."}
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"The human being asks about its own being; here Socrates turns that self-questioning into a philosophical method."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The Aristotelian substance; here you use it to understand the soul as the form of the body."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw that the human being is subject and object of its question; here existentialism starts from that self-reference."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw Ortega and perspectivism; here you integrate him into the Spanish philosophy of vital reason."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the question of time and change; here Heidegger takes it to human existence."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw that without freedom there is no morality; here Sartre turns freedom into the radical condition of existence."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"The human being is subject and object of its question; here existentialism starts from that self-reference."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"Ortega and perspectivism; here you integrate him into the Spanish philosophy of vital reason."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The question of time and change; here Heidegger takes it to human existence."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Without freedom there is no morality; here Sartre turns freedom into the radical condition of existence."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the nature-culture tension; here the Sophists formulate it as physis/nomos."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw fallacies; here you see why Socrates confronted the Sophists for their manipulative use of language."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw moral relativism; here you place it in the polis and in Protagoras."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"The nature-culture tension; here the Sophists formulate it as physis/nomos."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"Fallacies; here you see why Socrates confronted the Sophists for their manipulative use of language."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Moral relativism; here you place it in the polis and in Protagoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the definition of political animal; here you develop it within classical politics."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw how to define; here you use that tool to understand why Aristotle calls the human being 'political animal'."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"In Year 1 you already saw the human being as a social and political animal; here Plato and Aristotle ground it with their texts."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw that art transmits the values of the polis; here you see how Plato regulates it in his ideal city."}
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"The definition of political animal; here you develop it within classical politics."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"Definition; here you use that tool to understand why Aristotle calls the human being a ‘political animal’."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The human being as a social and political animal; here Plato and Aristotle ground it with their texts."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"Art transmits the values of the polis; here you see how Plato regulates it in his ideal city."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the inward gaze; here Descartes turns it into the first certainty."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the problem of the sources of knowledge; here you embody it in Descartes and Hume."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw mind-body dualism; here you study it within Cartesian rationalism."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw the difference between deduction and induction; here you use it to distinguish rationalism and empiricism."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw Hume's emotivist ethics; here you connect it with his empiricism."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw the aesthetic Hume; here you study him as a central figure of empiricism."}
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"The inward gaze; here Descartes turns it into the first certainty."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The problem of the sources of knowledge; here you embody it in Descartes and Hume."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"Mind-body dualism; here you study it within Cartesian rationalism."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"The difference between deduction and induction; here you use it to distinguish rationalism and empiricism."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Hume's emotivist ethics; here you connect it with his empiricism."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"The aesthetic Hume; here you study him as a central figure of empiricism."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the question of the purpose of life; here Aristotle answers it with eudaimonia."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw the difference between morality and ethics; here you place it in the classical authors."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you saw the formative role of the emotions in art; here you connect it with Aristotle's ethics."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"The question of the purpose of life; here Aristotle answers it with eudaimonia."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"The difference between morality and ethics; here you place it in the classical authors."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"The formative role of the emotions in art; here you connect it with Aristotle's ethics."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you saw the answers to the question of meaning; here you compare the therapies of the Hellenistic schools."},
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you saw scepticism as an attitude; here you study it as a Hellenistic school."},
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you saw the debate about freedom; here you see it in the Hellenistic schools."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you saw eudaimonist ethics; here you see its Hellenistic developments."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"The answers to the question of meaning; here you compare the therapies of the Hellenistic schools."},
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"Scepticism as an attitude; here you study it as a Hellenistic school."},
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The debate about freedom; here you see it in the Hellenistic schools."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Eudaimonist ethics; here you see its Hellenistic developments."}
     ],
     "fil-t3": [
-      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"In Year 1 you opened the question of the limits of human knowledge."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"In Year 1 you saw that the senses and reason compete as sources of knowledge."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you distinguished the senses and reason as paths to knowledge."},
-      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"In Year 1 you saw scepticism as a stance towards knowledge."},
-      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"In Year 1 you saw truth as a property of our judgements."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche and postmodernity: Habermas versus the rupture theorists","txt":"In Year 1 you examined the notion of truth and its criteria."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you saw how post-truth and fake news manipulate conviction."},
-      {"k":"hf-modernidad","n":13,"tit":"The birth of modernity: the Renaissance, Protestantism and the Scientific Revolution","txt":"In Year 1 you saw science as a system of rational knowledge."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"In Year 1 you saw Ortega's perspectivism and the role of representation."},
-      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"In Year 1 you saw that knowing serves to avoid being deceived."},
-      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"In Year 1 you learnt to distrust what seems evident."},
-      {"k":"hf-mito","n":3,"tit":"The emergence of philosophy: from myth to logos","txt":"In Year 1 you saw that science and philosophy are born of the same rational attitude."}
+      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"The question of the limits of human knowledge."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"The senses and reason compete as sources of knowledge."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"The senses and reason as paths to knowledge."},
+      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"Scepticism as a stance towards knowledge."},
+      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"Truth as a property of our judgements."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche and postmodernity: Habermas versus the rupture theorists","txt":"The notion of truth and its criteria."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"How post-truth and fake news manipulate conviction."},
+      {"k":"hf-modernidad","n":13,"tit":"The birth of modernity: the Renaissance, Protestantism and the Scientific Revolution","txt":"Science as a system of rational knowledge."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"Ortega's perspectivism and the role of representation."},
+      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"Knowing serves to avoid being deceived."},
+      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"Distrusting what seems evident."},
+      {"k":"hf-mito","n":3,"tit":"The emergence of philosophy: from myth to logos","txt":"Science and philosophy are born of the same rational attitude."}
     ],
     "hf-posmodernidad": [
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"You already saw in Year 1 the question of truth; here you put it in crisis with Nietzsche and postmodernity."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"You already saw in Year 1 Nietzschean suspicion; here you see its postmodern legacy."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"You already saw in Year 1 Duchamp's rupture; here you read it as a symptom of postmodernity."}
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The question of truth; here you put it in crisis with Nietzsche and postmodernity."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Nietzschean suspicion; here you see its postmodern legacy."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"Duchamp's rupture; here you read it as a symptom of postmodernity."}
     ],
     "hf-sospecha": [
-      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"You already saw in Year 1 the need not to be deceived; here you apply it as philosophical suspicion."},
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"You already saw in Year 1 Nietzsche's moral suspicion; here you compare it with Marx and Freud."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"You already saw in Year 1 the Marxist critique of the pact between unequals; here Marx inaugurates economic suspicion."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"You already saw in Year 1 that art transmits values and interests; here you apply philosophical suspicion."}
+      {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"The need not to be deceived; here you apply it as philosophical suspicion."},
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Nietzsche's moral suspicion; here you compare it with Marx and Freud."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The Marxist critique of the pact between unequals; here Marx inaugurates economic suspicion."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"Art transmits values and interests; here you apply philosophical suspicion."}
     ],
     "fil-metafisica": [
-      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"In Year 1 you saw that science does not replace metaphysics."},
-      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"In Year 1 you opened the question of reality and existence."},
-      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"In Year 1 you saw Parmenides' suspicion that the world is not what it seems."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you saw that the real may not be the apparent."},
-      {"k":"hf-metafisica","n":15,"tit":"The modern metaphysical debate: dualism and materialism","txt":"In Year 1 you distinguished monism, pluralism, idealism and materialism."},
-      {"k":"hf-antropologia","n":7,"tit":"Classical anthropology: Socrates, Plato and Aristotle","txt":"In Year 1 you saw that substance is the concrete thing composed of matter and form."},
-      {"k":"hf-medieval","n":11,"tit":"Medieval philosophy: stages, methods and the problem of universals","txt":"In Year 1 you distinguished substance, essence and accidents."},
-      {"k":"hf-fe-razon","n":12,"tit":"Faith and reason: the assimilation of Greek philosophy and the existence of God","txt":"In Year 1 you separated essence and existence."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"In Year 1 you saw Descartes' dualism and its problem of interaction."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you asked whether an artificial intelligence could think."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"In Year 1 you saw that time raises the problem of identity."},
-      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"In Year 1 you distinguished determinism, libertarianism and compatibilism."},
-      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"In Year 1 you saw that without freedom blaming or congratulating would make no sense."}
+      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"Science does not replace metaphysics."},
+      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"The question of reality and existence."},
+      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"Parmenides' suspicion that the world is not what it seems."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"The real may not be the apparent."},
+      {"k":"hf-metafisica","n":15,"tit":"The modern metaphysical debate: dualism and materialism","txt":"Monism, pluralism, idealism and materialism."},
+      {"k":"hf-antropologia","n":7,"tit":"Classical anthropology: Socrates, Plato and Aristotle","txt":"Substance is the concrete thing composed of matter and form."},
+      {"k":"hf-medieval","n":11,"tit":"Medieval philosophy: stages, methods and the problem of universals","txt":"Substance, essence and accidents."},
+      {"k":"hf-fe-razon","n":12,"tit":"Faith and reason: the assimilation of Greek philosophy and the existence of God","txt":"The distinction between essence and existence."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"Descartes' dualism and its problem of interaction."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"The question of whether an artificial intelligence could think."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"Time raises the problem of identity."},
+      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"Determinism, libertarianism and compatibilism."},
+      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"Without freedom, blaming or congratulating would make no sense."}
     ],
     "hf-medieval": [
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"You already saw in Year 1 what an essence is; here you see the medieval debate about whether it exists outside the mind."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"You already saw in Year 1 the A, E, I, O propositions; here you ask whether their universal terms really exist."}
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"What an essence is; here you see the medieval debate about whether it exists outside the mind."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"The A, E, I, O propositions; here you ask whether their universal terms really exist."}
     ],
     "hf-fe-razon": [
-      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"You already saw in Year 1 the distinction between essence and existence; here Aquinas uses it to speak of God."},
-      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"You already saw in Year 1 Ockham's razor; here you relate it to William of Ockham's thought and his idea of faith-reason."}
+      {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"The distinction between essence and existence; here Aquinas uses it to speak of God."},
+      {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"Ockham's razor; here you relate it to William of Ockham's thought and his idea of faith-reason."}
     ],
     "fil-t4": [
-      {"k":"hf-metodos","n":2,"tit":"The methods of philosophy","txt":"In Year 1 you saw that logic is born with Aristotle as the study of the form of reasoning."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"In Year 1 you saw that deduction guarantees the conclusion and induction only makes it probable."},
-      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"In Year 1 you saw that Frege and Russell created the formal logic that underpins computer science and analytic philosophy."},
-      {"k":"hf-medieval","n":11,"tit":"Medieval philosophy: stages, methods and the problem of universals","txt":"In Year 1 you saw that categorical propositions speak of all or some S."},
-      {"k":"hf-sofistas","n":5,"tit":"The Greek Enlightenment: the Sophists, Socrates and Aspasia","txt":"In Year 1 you saw that recognising fallacies is defending oneself against deception and manipulation."},
-      {"k":"hf-fe-razon","n":12,"tit":"Faith and reason: the assimilation of Greek philosophy and the existence of God","txt":"In Year 1 you saw that Ockham's razor demands not multiplying assumptions beyond necessity."},
-      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"In Year 1 you saw that a good definition combines the proximate genus and the specific difference."}
+      {"k":"hf-metodos","n":2,"tit":"The methods of philosophy","txt":"Logic is born with Aristotle as the study of the form of reasoning."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"Deduction guarantees the conclusion and induction only makes it probable."},
+      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"Frege and Russell created the formal logic that underpins computer science and analytic philosophy."},
+      {"k":"hf-medieval","n":11,"tit":"Medieval philosophy: stages, methods and the problem of universals","txt":"Categorical propositions speak of all or some S."},
+      {"k":"hf-sofistas","n":5,"tit":"The Greek Enlightenment: the Sophists, Socrates and Aspasia","txt":"Recognising fallacies is defending oneself against deception and manipulation."},
+      {"k":"hf-fe-razon","n":12,"tit":"Faith and reason: the assimilation of Greek philosophy and the existence of God","txt":"Ockham's razor demands not multiplying assumptions beyond necessity."},
+      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"A good definition combines the proximate genus and the specific difference."}
     ],
     "fil-t5": [
-      {"k":"hf-etica","n":8,"tit":"Classical ethics: intellectualism, virtues and eudaimonia","txt":"In Year 1 you distinguished morality and ethics and opened the question of the good life."},
-      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"In Year 1 you raised the question of the good life as an ethical problem."},
-      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"In Year 1 you saw that morality presupposes freedom and that Kant opposes autonomy to heteronomy."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"In Year 1 you linked freedom and moral responsibility."},
-      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"In Year 1 you studied the material ethics that seek happiness."},
-      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"In Year 1 you opposed autonomy and heteronomy."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"In Year 1 you saw Hume's emotivism: moral judgements express feelings."},
-      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"In Year 1 you saw that Ayer turns emotivism into an analysis of moral language."},
-      {"k":"hf-sofistas","n":5,"tit":"The Greek Enlightenment: the Sophists, Socrates and Aspasia","txt":"In Year 1 you distinguished moral objectivism, relativism and subjectivism."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you saw that moral objectivism affirms universal moral truths."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarianism and liberalism: the foundations of capitalism","txt":"In Year 1 you studied Bentham's felicific calculus."},
-      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"In Year 1 you saw Nietzsche's genealogy of morality."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche and postmodernity: Habermas versus the rupture theorists","txt":"In Year 1 you studied Nietzsche's critique of morality."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you studied the ethics of care of Noddings and Tronto."},
-      {"k":"hf-beauvoir","n":26,"tit":"Contemporary feminism: Simone de Beauvoir","txt":"In Year 1 you saw the ethics of care as a theory in its own right."},
-      {"k":"hf-capitalismo","n":22,"tit":"The critique of capitalism: from Marx to Rawls","txt":"In Year 1 you distinguished the ethics of minima and ethics of maxima."}
+      {"k":"hf-etica","n":8,"tit":"Classical ethics: intellectualism, virtues and eudaimonia","txt":"The difference between morality and ethics, and the question of the good life."},
+      {"k":"hf-historicidad","n":1,"tit":"Historicity and universality of philosophy","txt":"The question of the good life as an ethical problem."},
+      {"k":"hf-etica-deber","n":20,"tit":"Ethics of happiness and ethics of duty: Kant versus utilitarianism","txt":"Morality presupposes freedom, and Kant opposes autonomy to heteronomy."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentialism: Heidegger, Sartre and Spanish philosophy","txt":"The link between freedom and moral responsibility."},
+      {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"The material ethics that seek happiness."},
+      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"Autonomy versus heteronomy."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"Hume's emotivism: moral judgements express feelings."},
+      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"Ayer turns emotivism into an analysis of moral language."},
+      {"k":"hf-sofistas","n":5,"tit":"The Greek Enlightenment: the Sophists, Socrates and Aspasia","txt":"Moral objectivism, relativism and subjectivism."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"Moral objectivism affirms universal moral truths."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarianism and liberalism: the foundations of capitalism","txt":"Bentham's felicific calculus."},
+      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"Nietzsche's genealogy of morality."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche and postmodernity: Habermas versus the rupture theorists","txt":"Nietzsche's critique of morality."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"The ethics of care of Noddings and Tronto."},
+      {"k":"hf-beauvoir","n":26,"tit":"Contemporary feminism: Simone de Beauvoir","txt":"The ethics of care as a theory in its own right."},
+      {"k":"hf-capitalismo","n":22,"tit":"The critique of capitalism: from Marx to Rawls","txt":"The ethics of minima and ethics of maxima."}
     ],
     "hf-utilitarismo": [
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"You already saw in Year 1 utilitarianism; here you relate it to liberalism and capitalism."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"You already saw in Year 1 the great ideologies; here liberalism is studied as the foundation of capitalism."}
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"Utilitarianism; here you relate it to liberalism and capitalism."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The great ideologies; here liberalism is studied as the foundation of capitalism."}
     ],
     "hf-beauvoir": [
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"You already saw in Year 1 the ethics of care; here you inscribe it within contemporary feminism."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"You already saw in Year 1 the waves of feminism; here its ideas are thought through in depth with Beauvoir and Butler."}
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"The ethics of care; here you inscribe it within contemporary feminism."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The waves of feminism; here its ideas are thought through in depth with Beauvoir and Butler."}
     ],
     "hf-capitalismo": [
-      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"You already saw in Year 1 the ethics of minima; here you connect it with Rawls and Habermas."},
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"You already saw in Year 1 the veil of ignorance; here Rawls is understood at the end of the debate opened by Marx."},
-      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"You already saw in Year 1 the debate about the political role of art; here you situate it in the critique of capitalism."}
+      {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"The ethics of minima; here you connect it with Rawls and Habermas."},
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The veil of ignorance; here Rawls is understood at the end of the debate opened by Marx."},
+      {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"The debate about the political role of art; here you situate it in the critique of capitalism."}
     ],
     "fil-t6": [
-      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"In Year 1 you saw why the human being is a ‘political animal’; in Year 2 you will see how Plato and Aristotle founded political philosophy."},
-      {"k":"hf-contrato","n":16,"tit":"The origin of society and power: Machiavelli and the social contract","txt":"In Year 1 you saw the state as a pact as opposed to a natural community; in Year 2 you will read Hobbes, Locke and Rousseau in their own texts."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you imagined with Plato the just city; in Year 2 you will see the theory of the Forms that sustains it."},
-      {"k":"hf-capitalismo","n":22,"tit":"The critique of capitalism: from Marx to Rawls","txt":"In Year 1 you designed the just society behind the veil of ignorance; in Year 2 Rawls will appear as a response to the critique of capitalism."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarianism and liberalism: the foundations of capitalism","txt":"In Year 1 you outlined liberalism and socialism; in Year 2 you will see the philosophical bases of liberalism and its critique."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you glimpsed today's challenges; in Year 2 you will think them through with the philosophers of the twenty-first century."},
-      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"In Year 1 you travelled through the waves of feminism; in Year 2 you will see the first born within the Enlightenment."},
-      {"k":"hf-beauvoir","n":26,"tit":"Contemporary feminism: Simone de Beauvoir","txt":"In Year 1 you studied feminism and the gender perspective; in Year 2 you will read Simone de Beauvoir and Judith Butler."},
-      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"In Year 1 you read Marx's critique of capitalist society; in Year 2 he will be one of the masters of suspicion."}
+      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"Why the human being is a ‘political animal’ and how Plato and Aristotle founded political philosophy."},
+      {"k":"hf-contrato","n":16,"tit":"The origin of society and power: Machiavelli and the social contract","txt":"The state as a pact as opposed to a natural community, in the texts of Hobbes, Locke and Rousseau."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"Plato’s just city and the theory of Ideas that sustains it."},
+      {"k":"hf-capitalismo","n":22,"tit":"The critique of capitalism: from Marx to Rawls","txt":"The just society behind the veil of ignorance: Rawls responds to the critique of capitalism."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarianism and liberalism: the foundations of capitalism","txt":"Liberalism and socialism: the philosophical bases of liberalism and its critique."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"Today’s challenges, thought through with the philosophers of the twenty-first century."},
+      {"k":"hf-ilustracion","n":18,"tit":"The Enlightenment project: the power and limits of reason","txt":"The waves of feminism: the first is born within the Enlightenment."},
+      {"k":"hf-beauvoir","n":26,"tit":"Contemporary feminism: Simone de Beauvoir","txt":"Feminism and the gender perspective, with Simone de Beauvoir and Judith Butler."},
+      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"The critique of capitalist society: Marx, one of the masters of suspicion."}
     ],
     "hf-contrato": [
-      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"You already saw in Year 1 the idea of the pact; here each contractarian defends his own, text by text."}
+      {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"The idea of the pact; here each contractarian defends his own, text by text."}
     ],
     "fil-t7": [
-      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"In Year 1 you saw that the Pythagoreans explained beauty through number and proportion."},
-      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"In Year 1 you saw the objective conception of beauty among the Greeks."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"In Year 1 you saw that Hume unites the subjectivity of taste and the criterion of the critic."},
-      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"In Year 1 you saw that Kant distinguishes taste from mere personal preference."},
-      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"In Year 1 you saw that defining art is difficult because of the diversity of works."},
-      {"k":"hf-etica","n":8,"tit":"Classical ethics: intellectualism, virtues and eudaimonia","txt":"In Year 1 you saw that art can educate or purify emotions and values."},
-      {"k":"hf-capitalismo","n":22,"tit":"The critique of capitalism: from Marx to Rawls","txt":"In Year 1 you saw that art can commit itself or claim autonomy."},
-      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"In Year 1 you saw that art is not innocent and can serve interests."},
-      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"In Year 1 you saw that art has a political dimension."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche and postmodernity: Habermas versus the rupture theorists","txt":"In Year 1 you saw that contemporary art breaks with classical certainties."},
-      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"In Year 1 you saw that contemporary aesthetics is above all audiovisual."}
+      {"k":"hf-preso","n":4,"tit":"The problem of reality in the Presocratics","txt":"The Pythagoreans explained beauty through number and proportion."},
+      {"k":"hf-platon","n":6,"tit":"Plato: the theory of Ideas and the Republic","txt":"The objective conception of beauty among the Greeks."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalism and empiricism: Descartes and Hume","txt":"Hume unites the subjectivity of taste and the criterion of the critic."},
+      {"k":"hf-kant","n":19,"tit":"Kant’s critical philosophy and the problem of metaphysics","txt":"Kant distinguishes taste from mere personal preference."},
+      {"k":"hf-analitica","n":24,"tit":"Analytic philosophy: Wittgenstein and the linguistic turn","txt":"Defining art is difficult because of the diversity of works."},
+      {"k":"hf-etica","n":8,"tit":"Classical ethics: intellectualism, virtues and eudaimonia","txt":"Art can educate or purify emotions and values."},
+      {"k":"hf-capitalismo","n":22,"tit":"The critique of capitalism: from Marx to Rawls","txt":"Art can commit itself or claim autonomy."},
+      {"k":"hf-sospecha","n":21,"tit":"The philosophers of suspicion: Marx, Nietzsche and Freud","txt":"Art is not innocent and can serve interests."},
+      {"k":"hf-politica","n":9,"tit":"Classical politics: Plato and Aristotle","txt":"Art has a political dimension."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche and postmodernity: Habermas versus the rupture theorists","txt":"Contemporary art breaks with classical certainties."},
+      {"k":"hf-siglo21","n":27,"tit":"Today’s society: challenges of the 21st century","txt":"Contemporary aesthetics is above all audiovisual."}
     ]
   };
   var WEB_REPO = { fil: "aula-de-filosofia-web", hf: "historia-filosofia-web" };
@@ -664,12 +664,21 @@
      dicen a cuál van, «(en la web de 2.º)», sin estilos nuevos. */
   function marcarOtraWeb(root){
     if (!root) return;
+    var liso = function(s){ return String(s).replace(/\s+/g, " ").toLowerCase(); }, cajas = [], textos = [];
     root.querySelectorAll('a[href^="#"]').forEach(function(a){
       if (a.dataset.otraWeb) return;
       var dir = a.getAttribute("href").slice(1), otra = otraWebDe(dir); if (!otra) return;
       a.dataset.otraWeb = otra;
       a.setAttribute("href", urlOtraWeb(otra, dir)); a.target = "_blank"; a.rel = "noopener";
-      a.insertAdjacentText("afterend", " " + t(otra === "hf" ? "otraWebHf" : "otraWebFil"));
+      /* si el párrafo ya lo dice («está en la web de 2.º, en…»), no se repite. En neerlandés la etiqueta tiene dos partes
+         («…, in het Engels»): solo se quita la que ya está dicha. */
+      var caja = a.closest("p,li,td,blockquote"), i = cajas.indexOf(caja);
+      if (caja && i < 0){ i = cajas.push(caja) - 1; textos.push(liso(caja.textContent)); }
+      var rot = t(otra === "hf" ? "otraWebHf" : "otraWebFil").replace(/^\(|\)$/g, "").split(", ")
+        .filter(function(x){ return !caja || textos[i].indexOf(liso(x)) < 0; });
+      if (!rot.length) return;
+      a.insertAdjacentText("afterend", " (" + rot.join(", ") + ")");
+      if (caja) textos[i] += " " + liso(rot.join(", "));   // varios enlaces en un párrafo: se dice una vez
     });
   }
   /* (01-11) los enlaces que no se han marcado al pintar (otras vistas) también se abren en la otra web publicada,
@@ -908,7 +917,7 @@
     var T = coll("THEORY"), ks = temasDe(subject, true), C = G("CURSO");
     if (!ks.length && subject === "ipc" && Array.isArray(C) && view("clases")){   // 2.º ESO en castellano: las unidades de «Clases»
       return '<div class="sec-head"><h2 class="sec">' + esc(t("unidades")) + '</h2></div><ol class="itin-temas" style="--c:var(--ipc)">' + C.filter(function(u){ return u.sesiones && u.sesiones.length; }).map(function(u){
-        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-n">' + esc(t("unidad", { n: u.unidad })) + '</span><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
+        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
       }).join("") + '</ol>';
     }
     if (!ks.length) return "";
@@ -947,7 +956,7 @@
              presocráticos; «Filosofía · Tema 5», helenismo) va sangrado bajo su tema y NO repite la ficha «Tema N» */
           var declaraN = extra && !anexo && temaNum(T[k]) != null;
           var li = '<li' + (extra ? ' class="temas-extra"' : '') + ga + '><button type="button" data-igo="teoria" data-iarg="' + esc(k) + '">' +
-            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + (anexo && T[k].clase ? '<span class="temas-anexo">In class</span>' : '') + '</button></li>';
+            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + '</button></li>';
           if (anexo) exp.push(li);
           else { if (!extra) { flush(); nTemas++; } out += li; }
         });
