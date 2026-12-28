@@ -88,47 +88,47 @@ const MAQUETA = {
   "alt": "Fresco by Raphael with Plato and Aristotle in the centre",
   "pie": "The School of Athens (Raphael): Plato points upwards and Aristotle, towards the earth."
  },
- "fil-t2-3": {
+ "fil-t2-ampliacion-3": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_gauguin.jpg",
   "t": "Where Do We Come From? What Are We? Where Are We Going? (Gauguin)",
   "alt": "Large painting by Gauguin with human figures in a tropical landscape and the title of the three questions painted in the upper left-hand corner",
   "pie": "In 1897 Gauguin painted the same questions that open this section: what we are, where we come from and where we are going."
  },
- "fil-t2-76": {
+ "fil-t2-ampliacion-76": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_darwin_caricatura.jpg",
   "t": "Caricature of Darwin (1871)",
   "alt": "Victorian caricature depicting Darwin with an ape’s body, alluding to his theory of evolution",
   "pie": "The caricature shows the controversy Darwin unleashed when he applied natural selection to human beings, the same mechanism that explains the bacterial resistance described in this paragraph."
  },
- "fil-t2-11": {
+ "fil-t2-ampliacion-11": {
   "tipo": "esquema",
   "id": "FIL-T2-01",
   "pie": "The diagram summarises the distinction between hominisation (biology) and humanisation (culture) introduced in this paragraph."
  },
- "fil-t2-18": {
+ "fil-t2-ampliacion-18": {
   "tipo": "img",
   "src": "media/ilustraciones/altamira_bison.jpg",
   "t": "Bison of Altamira",
   "alt": "Palaeolithic cave painting of a bison in the Altamira cave, with ochre and black colours on the rock",
   "pie": "The Altamira bison is an example of intangible culture made into an object: belief, symbol and technique brought together on a rock wall."
  },
- "fil-t2-22": {
+ "fil-t2-ampliacion-22": {
   "tipo": "img",
   "src": "media/retratos/museo/beauvoir.jpg",
   "t": "Simone de Beauvoir",
   "alt": "Drawing of Simone de Beauvoir",
   "pie": "Beauvoir showed through her work that what is considered ‘natural’ in men and women is largely learned culture, which lies at the heart of the debate over ethnocentrism and relativism."
  },
- "fil-t2-29": {
+ "fil-t2-ampliacion-29": {
   "tipo": "img",
   "src": "media/retratos/museo/platon.jpg",
   "t": "Plato",
   "alt": "Marble bust of Plato with a beard and a serene expression",
   "pie": "Plato is the first great defender of dualism: the immortal soul imprisoned in a material body, the central idea of this paragraph."
  },
- "fil-t2-32": {
+ "fil-t2-ampliacion-32": {
   "tipo": "esquema",
   "id": "FIL-T2-02",
   "pie": "The diagram arranges the positions in the mind-body debate (dualism, identity theory, functionalism) summarised in this paragraph."
@@ -140,14 +140,14 @@ const MAQUETA = {
   "alt": "Photograph of Karl Marx seated, with a beard and dark suit, taken by John Jabez Edwin Mayall in 1875",
   "pie": "Marx is the first author cited in this paragraph on contemporary conceptions of the human being: work, alienation and social being."
  },
- "fil-t2-50": {
+ "fil-t2-ampliacion-50": {
   "tipo": "img",
   "src": "media/retratos/museo/kant.jpg",
   "t": "Immanuel Kant",
   "alt": "Portrait of Immanuel Kant painted by Johann Gottlieb Becker, wearing a white wig and period dress",
   "pie": "Kant formulated the concept of the person as an end in itself and never merely as a means, which is exactly what this paragraph defines."
  },
- "fil-t2-67": {
+ "fil-t2-ampliacion-67": {
   "tipo": "img",
   "src": "media/retratos/museo2/camus.jpg",
   "t": "Albert Camus",

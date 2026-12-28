@@ -386,7 +386,7 @@
     ],
     "hf-historicidad": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw what philosophy is; here you distinguish its historicity and its universality."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the question about the human being; here you treat it as a universal question that reappears in each context."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the question about the human being; here you treat it as a universal question that reappears in each context."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw that asking what exists is inevitable; here you see how that question reappears historically."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw the question of the good life; here you see why it reappears in different contexts."}
     ],
@@ -396,13 +396,13 @@
     ],
     "hf-preso": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the rational origin of philosophy; here you make concrete that search in the problem of physis and arché."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the enigma of identity; here you connect it with the Presocratic problem of change."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the enigma of identity; here you connect it with the Presocratic problem of change."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the appearance/reality opposition; here you place it in the Presocratic problem of being."},
       {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw beauty as number; here you return to the Pythagoreans as philosophers of physis."}
     ],
     "hf-platon": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the types of knowledge; here you distinguish opinion and science in Plato."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the body-soul separation; here Plato grounds it in his theory of Ideas."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the body-soul separation; here Plato grounds it in his theory of Ideas."},
       {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the tension between senses and reason; here you explain it from the Platonic theory of Ideas."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the suspicion about the senses; here Plato transforms it into the theory of Ideas."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw moral objectivism; here Plato gives it its metaphysical foundation."},
@@ -427,18 +427,18 @@
     ],
     "hf-metafisica": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw what metaphysics is; here you enter the modern debate between dualism and materialism."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the dualism/monism opposition; here you place it in modern metaphysics."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the dualism/monism opposition; here you place it in modern metaphysics."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the types of reality; here you see the modern debate between dualism and materialism."}
     ],
     "hf-etica-deber": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw that ethics is a branch; here you distinguish ethics of happiness and ethics of duty."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the idea of person; here Kant grounds it as an end in itself and dignity."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the idea of person; here Kant grounds it as an end in itself and dignity."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the problem of freedom; here Kant requires it for the ethics of duty."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw Kantian autonomy; here you integrate it into the ethics of duty."}
     ],
     "hf-analitica": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw the relationship between philosophy and science; here you study the philosophy of science and the linguistic turn."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw that language defines the person; here you study how language orders the world."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw that language defines the person; here you study how language orders the world."},
       {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the truth of judgements; here you analyse it from language and logic."},
       {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw the logic of Frege and Russell; here you understand why Russell wanted to order the world in words."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw Ayer's emotivism; here you place it within analytic philosophy."},
@@ -450,7 +450,7 @@
     ],
     "hf-siglo21": [
       {"k":"fil-t1","n":1,"tit":"What is philosophy?","txt":"In Year 1 you already saw what philosophy is for; here you apply those functions to the challenges of the 21st century."},
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw that culture constructs identity and norms; here you analyse gender and body norms as social constructions."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"The human being according to the sciences: hominisation and humanisation","txt":"In Year 1 you already saw that culture constructs identity and norms; here you analyse gender and body norms as social constructions."},
       {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the problem of post-truth; here you insert it into the challenges of the 21st century."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the problem of artificial mind; here you connect it with the challenges of the virtual world and care."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw the ethics of care; here you apply it to the challenges of the 21st century."},
@@ -474,28 +474,28 @@
       {"k":"hf-helenismo","n":10,"tit":"Hellenism: Cynicism, Stoicism, Epicureanism and Scepticism","txt":"In Year 1 you saw that there are several answers to the meaning of life."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw that the human being asks about its own being; here Socrates turns that self-questioning into a philosophical method."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw that the human being asks about its own being; here Socrates turns that self-questioning into a philosophical method."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the Aristotelian substance; here you use it to understand the soul as the form of the body."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw that the human being is subject and object of its question; here existentialism starts from that self-reference."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw that the human being is subject and object of its question; here existentialism starts from that self-reference."},
       {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw Ortega and perspectivism; here you integrate him into the Spanish philosophy of vital reason."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw the question of time and change; here Heidegger takes it to human existence."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw that without freedom there is no morality; here Sartre turns freedom into the radical condition of existence."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the nature-culture tension; here the Sophists formulate it as physis/nomos."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the nature-culture tension; here the Sophists formulate it as physis/nomos."},
       {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw fallacies; here you see why Socrates confronted the Sophists for their manipulative use of language."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw moral relativism; here you place it in the polis and in Protagoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the definition of political animal; here you develop it within classical politics."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the definition of political animal; here you develop it within classical politics."},
       {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw how to define; here you use that tool to understand why Aristotle calls the human being 'political animal'."},
       {"k":"fil-t6","n":6,"tit":"Life in society (Political philosophy)","txt":"In Year 1 you already saw the human being as a social and political animal; here Plato and Aristotle ground it with their texts."},
       {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw that art transmits the values of the polis; here you see how Plato regulates it in his ideal city."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the inward gaze; here Descartes turns it into the first certainty."},
+      {"k":"fil-t2","n":2,"tit":"The human being: the philosophical view","txt":"In Year 1 you already saw the inward gaze; here Descartes turns it into the first certainty."},
       {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you already saw the problem of the sources of knowledge; here you embody it in Descartes and Hume."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you already saw mind-body dualism; here you study it within Cartesian rationalism."},
       {"k":"fil-t4","n":4,"tit":"Logic and argumentation","txt":"In Year 1 you already saw the difference between deduction and induction; here you use it to distinguish rationalism and empiricism."},
@@ -503,12 +503,12 @@
       {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you already saw the aesthetic Hume; here you study him as a central figure of empiricism."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you already saw the question of the purpose of life; here Aristotle answers it with eudaimonia."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you already saw the question of the purpose of life; here Aristotle answers it with eudaimonia."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you already saw the difference between morality and ethics; here you place it in the classical authors."},
       {"k":"fil-t7","n":7,"tit":"What is art? (Aesthetics)","txt":"In Year 1 you saw the formative role of the emotions in art; here you connect it with Aristotle's ethics."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","n":2,"tit":"What is the human being?","txt":"In Year 1 you saw the answers to the question of meaning; here you compare the therapies of the Hellenistic schools."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Going further: body and mind, culture, identity and meaning","txt":"In Year 1 you saw the answers to the question of meaning; here you compare the therapies of the Hellenistic schools."},
       {"k":"fil-t3","n":3,"tit":"What can we know?","txt":"In Year 1 you saw scepticism as an attitude; here you study it as a Hellenistic school."},
       {"k":"fil-metafisica","n":"M","tit":"Reality: what is there and what is it like? (Metaphysics)","txt":"In Year 1 you saw the debate about freedom; here you see it in the Hellenistic schools."},
       {"k":"fil-t5","n":5,"tit":"The questions of ethics","txt":"In Year 1 you saw eudaimonist ethics; here you see its Hellenistic developments."}
@@ -686,14 +686,15 @@
     var url = urlOtraWeb(otra, "teoria/");
     return '<div class="fin-bloque fin-puentes"><h3>' + esc(t(subject === "fil" ? "puenteFil" : "puenteHf")) + '</h3>' + arr.map(function(x){
       var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) : x.n) + " · " + x.tit;
-      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + x.k) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
+      /* (27-12-2026) «ir»: el apartado al que lleva el puente cuando no está en la entrada «k» (que sigue siendo la clave del cuestionario previo) */
+      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.ir || x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + (x.ir || x.k)) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
       /* (01-11, sesión 110) cuestionario de conocimientos previos del puente (previosview.js, solo si existe) */
       var pv = window.Previos ? window.Previos.botonPuente(subject === "fil" ? key + "|" + x.k : x.k + "|" + key) : "";
       return '<div class="fin-puente">' + a + '<p>' + esc(x.txt) + '</p>' + pv + '</div>'; }).join("") + '</div>';
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Emotions: the body that evaluates"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "From attitudes to policies: five models of living together"]],
+    "fil-t2": [["#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Emotions: the body that evaluates"], ["#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad", "From attitudes to policies: five models of living together"]],
     "fil-t3": [["#teoria/fil-t3/1", "Can we trust what we perceive and remember?"], ["#teoria/fil-t3/5", "Post-truth in more depth"], ["#teoria/fil-t3/7", "Who has been able to do science: barriers with a date"], ["#teoria/fil-t3/7", "The Matilda effect"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "Artificial intelligence as an object of philosophical study"]],
     "fil-t4": [["#teoria/fil-t4/12", "Why we reason badly: cognitive biases"]],
@@ -815,7 +816,8 @@
   }
   /* (11-11) el rastro también se rehace al cambiar de tema dentro de #teoria (por la dirección, el buscador o un enlace
      del texto): esos cambios llaman a loadTheory sin pasar por show(), y la miga se quedaba con el tema anterior */
-  function teoriaCambia(k){ renderTeoria(k); var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
+  function teoriaCambia(k){ renderTeoria(G("theoryKey") != null ? G("theoryKey") : k);   /* (27-12-2026) el tema que se ha abierto: k puede ser «tema/apartado» o una dirección que se reenvía a otra entrada */
+    var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
   wrap("loadTheory", teoriaCambia); wrap("loadDeck", renderDeck); wrap("loadQuiz", renderQuiz); wrap("loadClase", renderClase);
 
   /* ---------- itinerario PAU (Historia de la Filosofía) ---------- */
@@ -867,6 +869,7 @@
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
     ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos"]],
     ["fil-t2", "ant", [], []],
+    ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
     ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
@@ -885,7 +888,7 @@
       while ((m = re.exec(T[b[0]].html || ""))) {
         var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
         if (b[3].indexOf(b[0] + "/" + a) >= 0) { aps[b[0] + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
-        j++; out += boton(b[0], a, n + "." + j, tit, ga);
+        j++; out += boton(b[0], (T[b[0]].slug || [])[a - 1] || a, n + "." + j, tit, ga);
       }
       b[2].forEach(function(k){ if (!T[k]) return; usadas[k] = 1; j++; out += boton(k, 0, n + "." + j, strip(T[k].title), ga); });
       var exp = b[3].filter(function(k){ if (aps[k]) return true; if (T[k]) { usadas[k] = 1; return true; } return false; }).map(function(k){
