@@ -18,9 +18,9 @@ const PAU_GRUPOS = [
     ["guia-modelos-ej1", "Worked"]], mas: ["comentario", "worked examples for each author"] },
   { t: "Exercise 2 · Essay", d: "3 marks: for, against and your opinion.", g: [
     ["guia-disertacion", "Method"], ["guia-modelos-dis", "Worked"]], mas: ["disertaciones", "one guide per author and the dilemmas"] },
-  { t: "Exercise 3 · Rethinking the History of Philosophy", d: "3 marks: set out a question from the History of Philosophy.", g: [
+  { t: "Exercise 3 · Reviewing the History of Philosophy", d: "3 marks: set out a question from the History of Philosophy.", g: [
     ["ejercicio3", "What is asked"], ["guia-tema", "Method"], ["comparativas-temas", "Review by topic"], ["guia-modelos-ej3", "Worked"]] },
-  { t: "The five readings", d: "Which fragments are included and where the quotations come from.", g: [
+  { t: "The five readings", d: "Which fragments have come up and where the quotations come from.", g: [
     ["guia-fragmentos", "Fragments"], ["guia-bibliografia", "Sources"]], mas: ["lecturas", "the complete texts with their guide"] },
   { t: "Practise: mock exams", d: "Complete exams in the 2026 format.", g: [
     ["simulacros-intro", "How to use them"], ["simulacro1", "Mock exam"], ["simulacro2", "Mock exam"], ["simulacro3", "Mock exam"], ["simulacro4", "Mock exam"]] }

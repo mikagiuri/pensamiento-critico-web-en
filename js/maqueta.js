@@ -1542,7 +1542,7 @@ const MAQUETA = {
  "hf-beauvoir-9": {
   "tipo": "crono",
   "id": "C9-KRO-01",
-  "pie": "The timeline shows feminism as a social movement with waves and milestones, not as a list of women authors."
+  "pie": "The timeline shows feminism as a social movement with waves, not as a list of women authors."
  },
  "hf-beauvoir-22": {
   "tipo": "esquema",
