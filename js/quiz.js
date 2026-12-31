@@ -26,7 +26,7 @@ function quizEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil &
 /* Clasificador de temas: temas de cada materia (en orden) y tema de cada cuestionario.
    Al añadir un cuestionario a QUIZZES, añadir aquí su clave; si falta, sale en «Otros». */
 const QUIZ_TEMAS = {
-  fil: { T1: "What is philosophy?", T2: "The human being", T3: "Knowledge and truth", M: "La realidad (Metafísica)", T4: "Logic and argumentation", T5: "Ethics", T6: "Life in society: politics", T7: "Aesthetics: what is art?" },
+  fil: { T1: "What is philosophy?", T2: "The human being", T3: "Knowledge and truth", M: "Reality (Metaphysics)", T4: "Logic and argumentation", T5: "Ethics", T6: "Life in society: politics", T7: "Aesthetics: what is art?" },
   hf: { T1: "Historicity and universality", T2: "The methods of philosophy", T3: "From myth to logos", T4: "The Presocratics", T5: "Sophists, Socrates and Aspasia", T6: "Plato: Forms and The Republic", T7: "Classical anthropology", T8: "Classical ethics", T9: "Classical politics", T10: "Hellenism",
     T11: "Medieval philosophy and universals", T12: "Faith and reason", T13: "The Renaissance and the scientific revolution", T14: "Rationalism and empiricism", T15: "Dualism and materialism", T16: "Society and power: the social contract", T17: "Utilitarianism and liberalism",
     T18: "The Enlightenment", T19: "Kant: critique and metaphysics", T20: "Ethics of happiness and of duty", T21: "The masters of suspicion", T22: "Critique of capitalism: from Marx to Rawls", T23: "Nietzsche and postmodernity", T24: "Analytic philosophy", T25: "Existentialism", T26: "Feminism", T27: "Challenges of the 21st century" },

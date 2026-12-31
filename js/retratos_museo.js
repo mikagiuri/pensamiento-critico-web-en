@@ -138,7 +138,7 @@ const RETRATOS = [
   "name": "The allegory of the cave",
   "aliases": [
    "allegory of the cave",
-   "myth of the cave",
+   "allegory of the cave",
    "cave"
   ],
   "file": "media/retratos/museo/caverna.jpg",
