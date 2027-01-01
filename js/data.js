@@ -49,57 +49,68 @@ const DECKS = {
    [
     "💬",
     "Opinion",
-    "What someone thinks about something. It is worth more when it is backed by reasons and not just by tastes."
+    "What someone thinks about something. It is worth more when it is backed by reasons and not just by tastes.",
+    "#z1pt"
    ],
    [
     "🧩",
     "Argument",
-    "A claim (conclusion) defended with reasons (premises)."
+    "A claim (conclusion) defended with reasons (premises).",
+    "#aabf"
    ],
    [
     "❓",
     "Question",
-    "The tool of thought: it opens up enquiry instead of closing it."
+    "The tool of thought: it opens up enquiry instead of closing it.",
+    "#hyc3"
    ],
    [
     "🗣️",
     "Debate",
-    "Confronting positions with arguments in order to defend an idea."
+    "Confronting positions with arguments in order to defend an idea.",
+    "#dk1s"
    ],
    [
     "🤝",
     "Dialogue",
-    "Thinking together to get closer to the truth, not to ‘win’."
+    "Thinking together to get closer to the truth, not to ‘win’.",
+    "#y3uq"
    ],
    [
     "🔍",
     "Critical thinking",
-    "Examining ideas (our own and others’) before accepting them, looking for reasons and evidence."
+    "Examining ideas (our own and others’) before accepting them, looking for reasons and evidence.",
+    "#6wth"
    ],
    [
     "📏",
     "Criterion",
-    "The reason or rule on which I base a judgement or a decision."
+    "The reason or rule on which I base a judgement or a decision.",
+    "#r00e"
    ],
    [
     "🧭",
     "Autonomy",
-    "Thinking and deciding for yourself, with your own judgement, instead of following the crowd."
+    "Thinking and deciding for yourself, with your own judgement, instead of following the crowd.",
+    "#8bre"
    ],
    [
     "🕊️",
     "Principle of charity",
-    "Interpreting the other person’s position in its strongest version before criticising it."
+    "Interpreting the other person’s position in its strongest version before criticising it.",
+    "#5dq5"
    ],
    [
     "⚔️",
     "Conflict",
-    "A clash of interests or ideas; it can be resolved through dialogue and negotiation."
+    "A clash of interests or ideas; it can be resolved through dialogue and negotiation.",
+    "#0m80"
    ],
    [
     "🤲",
     "Negotiation",
-    "Seeking an agreement in which the parties give up something in order to gain something."
+    "Seeking an agreement in which the parties give up something in order to gain something.",
+    "#hoqw"
    ]
   ]
  },
@@ -110,52 +121,62 @@ const DECKS = {
    [
     "🙅",
     "Ad hominem",
-    "Attacking the person instead of their argument: ‘What can you say, when you arrive late every day?’."
+    "Attacking the person instead of their argument: ‘What can you say, when you arrive late every day?’.",
+    "#6h1l"
    ],
    [
     "🥊",
     "Straw man",
-    "Distorting what the other person says in order to rebut a version that is easier to knock down."
+    "Distorting what the other person says in order to rebut a version that is easier to knock down.",
+    "#36eh"
    ],
    [
     "🚪",
     "False dilemma",
-    "Presenting only two options when there are more: ‘Either you are with me or you are against me’."
+    "Presenting only two options when there are more: ‘Either you are with me or you are against me’.",
+    "#389c"
    ],
    [
     "👥",
     "Ad populum",
-    "‘Everybody does it, so it is good.’ That many people do it does not make it true."
+    "‘Everybody does it, so it is good.’ That many people do it does not make it true.",
+    "#jbgs"
    ],
    [
     "🎓",
     "Appeal to authority",
-    "‘A famous person says so, so it must be true.’ Quoting someone who is not an expert on the subject."
+    "‘A famous person says so, so it must be true.’ Quoting someone who is not an expert on the subject.",
+    "#a7va"
    ],
    [
     "🔗",
     "False cause (post hoc)",
-    "Believing that if something happened afterwards, it was because of it: ‘I passed wearing these socks’."
+    "Believing that if something happened afterwards, it was because of it: ‘I passed wearing these socks’.",
+    "#mca2"
    ],
    [
     "😱",
     "Appeal to fear",
-    "Persuading by scaring with terrible consequences for which no evidence is given."
+    "Persuading by scaring with terrible consequences for which no evidence is given.",
+    "#1mpq"
    ],
    [
     "😢",
     "Appeal to pity",
-    "Arousing sympathy instead of giving reasons."
+    "Arousing sympathy instead of giving reasons.",
+    "#blia"
    ],
    [
     "🎲",
     "Hasty generalisation",
-    "Drawing a general rule from very few cases: ‘I went twice and it was always full’."
+    "Drawing a general rule from very few cases: ‘I went twice and it was always full’.",
+    "#2src"
    ],
    [
     "⏳",
     "Appeal to tradition",
-    "‘It has always been done this way’, as if that alone justified it."
+    "‘It has always been done this way’, as if that alone justified it.",
+    "#lx2a"
    ]
   ]
  },
@@ -166,37 +187,44 @@ const DECKS = {
    [
     "🧲",
     "Confirmation bias",
-    "Seeking out and believing only what confirms what I already think, ignoring the rest."
+    "Seeking out and believing only what confirms what I already think, ignoring the rest.",
+    "#fu5j"
    ],
    [
     "⚓",
     "Anchoring",
-    "Sticking to the first piece of information received when judging (the first price, the first figure)."
+    "Sticking to the first piece of information received when judging (the first price, the first figure).",
+    "#5wfd"
    ],
    [
     "📺",
     "Availability",
-    "Believing something is more likely just because I remember it easily (it is often in the news)."
+    "Believing something is more likely just because I remember it easily (it is often in the news).",
+    "#r1hi"
    ],
    [
     "🐑",
     "Bandwagon effect",
-    "Thinking or giving an opinion like the group so as not to be left out."
+    "Thinking or giving an opinion like the group so as not to be left out.",
+    "#9h2d"
    ],
    [
     "✨",
     "Halo effect",
-    "If I like someone or find them attractive, I take all their ideas to be good."
+    "If I like someone or find them attractive, I take all their ideas to be good.",
+    "#xyi7"
    ],
    [
     "⏰",
     "FOMO",
-    "Fear of missing out; it pushes you to decide on impulse so as not to be left behind."
+    "Fear of missing out; it pushes you to decide on impulse so as not to be left behind.",
+    "#uwpi"
    ],
    [
     "🔀",
     "Bias ≠ fallacy",
-    "A fallacy is an error in the argument; a bias is a mental shortcut that bends the way we think."
+    "A fallacy is an error in the argument; a bias is a mental shortcut that bends the way we think.",
+    "#e9xh"
    ]
   ]
  },
@@ -207,42 +235,50 @@ const DECKS = {
    [
     "🌟",
     "Testimonial / influencer",
-    "A famous person recommends the product so that you trust it."
+    "A famous person recommends the product so that you trust it.",
+    "#n67i"
    ],
    [
     "👥",
     "Everybody has it (bandwagon)",
-    "‘Join the millions who already use it’."
+    "‘Join the millions who already use it’.",
+    "#at1u"
    ],
    [
     "⏳",
     "Scarcity and urgency",
-    "‘Today only’, ‘last few left’: they pressure you to decide without thinking."
+    "‘Today only’, ‘last few left’: they pressure you to decide without thinking.",
+    "#6ywk"
    ],
    [
     "🌈",
     "Aspirational advertising",
-    "It does not sell the product, but the happy, admired life it promises."
+    "It does not sell the product, but the happy, admired life it promises.",
+    "#hrn2"
    ],
    [
     "😂",
     "Humour and emotion",
-    "It makes you laugh or feel moved so that you associate that feeling with the brand."
+    "It makes you laugh or feel moved so that you associate that feeling with the brand.",
+    "#2ztl"
    ],
    [
     "🎯",
     "Clickbait",
-    "An exaggerated headline that promises more than it delivers, so that you click."
+    "An exaggerated headline that promises more than it delivers, so that you click.",
+    "#otun"
    ],
    [
     "✅",
     "Cross-checking sources",
-    "Before believing or sharing: who is saying it? what is the evidence? do others confirm it?"
+    "Before believing or sharing: who is saying it? what is the evidence? do others confirm it?",
+    "#kc7q"
    ],
    [
     "🧠",
     "Media literacy",
-    "Knowing how to read the media critically: telling information, opinion and advertising apart."
+    "Knowing how to read the media critically: telling information, opinion and advertising apart.",
+    "#3ttw"
    ]
   ]
  },
@@ -253,42 +289,50 @@ const DECKS = {
    [
     "👣",
     "Ecological footprint",
-    "The productive land and sea needed to produce what we consume and absorb our waste. It is measured in global hectares."
+    "The productive land and sea needed to produce what we consume and absorb our waste. It is measured in global hectares.",
+    "#7ze0"
    ],
    [
     "🌱",
     "Biocapacity",
-    "What nature can regenerate in a year: forests, fisheries, harvests, soil."
+    "What nature can regenerate in a year: forests, fisheries, harvests, soil.",
+    "#rpb7"
    ],
    [
     "🌍",
     "How many planets?",
-    "Humanity consumes as if it had about 1.7 planets. Living as people do in Spain, more than two would be needed."
+    "Humanity consumes as if it had about 1.7 planets. Living as people do in Spain, more than two would be needed.",
+    "#tb3a"
    ],
    [
     "📅",
     "Overshoot Day",
-    "The date by which we have already used up what the planet regenerates in a whole year. Lately, at the end of July or the beginning of August."
+    "The date by which we have already used up what the planet regenerates in a whole year. Lately, at the end of July or the beginning of August.",
+    "#zpui"
    ],
    [
     "🏭",
     "Carbon footprint",
-    "The CO₂ we emit through energy, transport and what we buy. It is the largest part of the footprint of rich countries."
+    "The CO₂ we emit through energy, transport and what we buy. It is the largest part of the footprint of rich countries.",
+    "#ay8l"
    ],
    [
     "⚖️",
     "Environmental justice",
-    "Those who consume most are not those who suffer the consequences most: droughts and floods hit the poor harder."
+    "Those who consume most are not those who suffer the consequences most: droughts and floods hit the poor harder.",
+    "#4y04"
    ],
    [
     "♻️",
     "Reduce, reuse, recycle",
-    "In that order: the best thing is not to generate the waste; recycling is the last resort."
+    "In that order: the best thing is not to generate the waste; recycling is the last resort.",
+    "#3b5f"
    ],
    [
     "🎭",
     "Greenwashing",
-    "Advertising that paints something ‘green’ that is not. Ask: what really changes in what the company does?"
+    "Advertising that paints something ‘green’ that is not. Ask: what really changes in what the company does?",
+    "#krit"
    ]
   ]
  },
@@ -299,62 +343,74 @@ const DECKS = {
    [
     "🔍",
     "Stereotype or fact?",
-    "A fact can be checked and speaks of facts (‘30% of…’). A stereotype lumps a whole group together (‘all X are…’)."
+    "A fact can be checked and speaks of facts (‘30% of…’). A stereotype lumps a whole group together (‘all X are…’).",
+    "#2vq9"
    ],
    [
     "🌍",
     "Racism",
-    "Judging or treating someone worse because of their skin colour or ethnic origin, as if that said anything about what they are like."
+    "Judging or treating someone worse because of their skin colour or ethnic origin, as if that said anything about what they are like.",
+    "#yvx9"
    ],
    [
     "🧳",
     "Xenophobia",
-    "Rejection of people who come from other countries: they are seen as a threat or a burden without being known."
+    "Rejection of people who come from other countries: they are seen as a threat or a burden without being known.",
+    "#kve6"
    ],
    [
     "🪙",
     "Aporophobia",
-    "Rejection of poor people (a word coined by the philosopher Adela Cortina). A rich tourist is welcomed; a poor person is not."
+    "Rejection of poor people (a word coined by the philosopher Adela Cortina). A rich tourist is welcomed; a poor person is not.",
+    "#bg97"
    ],
    [
     "♀️",
     "Machismo and sexism",
-    "Believing that one gender is worth more or is suited to some things and not others (‘that’s for girls’, ‘boys don’t cry’)."
+    "Believing that one gender is worth more or is suited to some things and not others (‘that’s for girls’, ‘boys don’t cry’).",
+    "#94oz"
    ],
    [
     "🏳️‍🌈",
     "LGBTI-phobia",
-    "Rejection of or mockery towards people because of their sexual orientation or gender identity."
+    "Rejection of or mockery towards people because of their sexual orientation or gender identity.",
+    "#ki5y"
    ],
    [
     "👵",
     "Ageism",
-    "Prejudices about age: ‘old people don’t get it’, ‘young people know nothing’."
+    "Prejudices about age: ‘old people don’t get it’, ‘young people know nothing’.",
+    "#nsmx"
    ],
    [
     "♿",
     "Ableism",
-    "Treating people with disabilities as if they were less capable at everything, or only as objects of pity."
+    "Treating people with disabilities as if they were less capable at everything, or only as objects of pity.",
+    "#3i2a"
    ],
    [
     "🕊️",
     "Religious prejudice",
-    "Negative ideas about someone because of their religion or for having none."
+    "Negative ideas about someone because of their religion or for having none.",
+    "#tjvy"
    ],
    [
     "👀",
     "Based on appearance",
-    "Judging by the body, weight, clothes or face. Teasing about weight is one of the most common forms of bullying."
+    "Judging by the body, weight, clothes or face. Teasing about weight is one of the most common forms of bullying.",
+    "#8mwm"
    ],
    [
     "🧠",
     "Mental health stigma",
-    "Believing that someone with a mental health problem is dangerous, lazy or ‘making it up’. Stigma makes people not ask for help."
+    "Believing that someone with a mental health problem is dangerous, lazy or ‘making it up’. Stigma makes people not ask for help.",
+    "#udgr"
    ],
    [
     "🙋",
     "What can I do?",
-    "Ask for data before generalising, get to know the person before the label, and not laugh at the joke that humiliates."
+    "Ask for data before generalising, get to know the person before the label, and not laugh at the joke that humiliates.",
+    "#h1wk"
    ]
   ]
  },
@@ -365,62 +421,74 @@ const DECKS = {
    [
     "📅",
     "52 collections a year",
-    "There used to be about 4 collections a year; today some chains bring out a micro-collection every week."
+    "There used to be about 4 collections a year; today some chains bring out a micro-collection every week.",
+    "#to45"
    ],
    [
     "👕",
     "120 billion",
-    "According to the documentary, more than 120 billion garments are produced in the world every year."
+    "According to the documentary, more than 120 billion garments are produced in the world every year.",
+    "#opnn"
    ],
    [
     "🏷️",
     "Never worn",
-    "According to a Greenpeace study, around 40% of the clothes that are bought are never worn."
+    "According to a Greenpeace study, around 40% of the clothes that are bought are never worn.",
+    "#e2kd"
    ],
    [
     "🎉",
     "The party top",
-    "A party garment is worn on average once or twice before being thrown away."
+    "A party garment is worn on average once or twice before being thrown away.",
+    "#zauk"
    ],
    [
     "🛢️",
     "Clothes made from oil",
-    "About 70% of new fabrics are synthetic fibres made from oil."
+    "About 70% of new fabrics are synthetic fibres made from oil.",
+    "#mucy"
    ],
    [
     "♻️",
     "The myth of recycling",
-    "Recycling old clothes to make new clothes hardly exists: ‘recycled’ polyester comes mostly from plastic bottles."
+    "Recycling old clothes to make new clothes hardly exists: ‘recycled’ polyester comes mostly from plastic bottles.",
+    "#mpqq"
    ],
    [
     "🔥",
     "The destination: Bulgaria",
-    "Much discarded clothing ends up in poor countries of Eastern Europe, where some families burn it in stoves because they cannot afford firewood."
+    "Much discarded clothing ends up in poor countries of Eastern Europe, where some families burn it in stoves because they cannot afford firewood.",
+    "#o34j"
    ],
    [
     "☠️",
     "Toxic smoke",
-    "Burning fabrics with plastics releases polluting gases and dioxins, which can cause cancer."
+    "Burning fabrics with plastics releases polluting gases and dioxins, which can cause cancer.",
+    "#w8ie"
    ],
    [
     "📱",
     "Influencers",
-    "Social media push trends non-stop and lead straight to the online shop."
+    "Social media push trends non-stop and lead straight to the online shop.",
+    "#lmqf"
    ],
    [
     "🙂",
     "One day’s happiness",
-    "The joy of wearing new clothes lasts a very short time: that is why we buy again."
+    "The joy of wearing new clothes lasts a very short time: that is why we buy again.",
+    "#h1mc"
    ],
    [
     "🔄",
     "Alternatives",
-    "Second-hand, swapping, borrowing and mending clothes extend their life."
+    "Second-hand, swapping, borrowing and mending clothes extend their life.",
+    "#j2w5"
    ],
    [
     "🌱",
     "The most sustainable garment",
-    "The one that does not need to be made. The documentary’s conclusion: fast fashion will never be sustainable."
+    "The one that does not need to be made. The documentary’s conclusion: fast fashion will never be sustainable.",
+    "#kvaz"
    ]
   ]
  }
